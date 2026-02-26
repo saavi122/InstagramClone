@@ -1,0 +1,197 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html, body {
+  width: 100%;
+  height: 100%;
+  background-color: rgb(237, 236, 234);
+  /* background-image: url("https://i.pinimg.com/736x/05/ba/8a/05ba8a59feda9a7549ddb1afc9e8ea13.jpg"); */
+  background-repeat: no-repeat;
+    background-size: cover;
+}
+.img{
+    height: 100%;
+}
+.img img{
+    height: 100%;
+    width: 100%;
+    opacity: 0.4;
+}
+.nav{
+    top: 0;
+    display: flex;
+    position: fixed;
+    background-color: rgba(76, 76, 76, 0.305);
+    height: 100px;
+    width: 100%;
+}
+.nav-left{
+    height: 80px;
+    width: 25%;
+    /* background-color: aqua; */
+}
+.nav-left img{
+    height: 80px;
+    width: 80px;
+    margin-left: 150px;
+    margin-top: 10px;
+    border-radius: 20px;
+    z-index: 1;
+    opacity: 0.8;
+}
+.nav-left h2{
+    padding-left: 240px;
+    font-size: 40px;
+    margin-top: -70px;
+}
+.nav-middle{
+    height: 80px;
+    width: 40%;
+    /* background-color: rgba(228, 180, 227, 0.559); */
+}
+.nav-middle input{
+    background-color: rgb(230, 230, 230);
+    margin-left: 30px;
+    margin-top: 35px;
+    width: 500px;
+    height: 30px;
+    border-radius: 20px;
+    border: none;
+}
+.nav-right{
+    display: flex;
+    height: 80px;
+    width: 35%;
+    /* background-color: rgb(186, 208, 249); */
+    gap: 20px;
+}
+.nav-right h5{
+    display: flex;
+    margin-top: 40px;
+    margin-left: 30px;
+    font-size: 16px;
+}
+.b1 h1{
+    opacity: 1;
+}
+.b1{
+    margin-top: -450px;
+    font-size: 35px;
+    margin-left: -600px;
+    line-height: 70px;
+    color: black;
+    text-align: center;
+}
+h3{
+    padding-top: 10px;
+    padding-left: 230px;
+    color:brown;
+}
+.btn1{
+    margin-left: 400px;
+    margin-top: 40px;
+    height: 50px;
+    width: 130px;
+    color: black;
+}
+button:hover{
+    transition: all ease-in 0.6ms;
+    background-color: antiquewhite;
+}
+.con_2{
+    display: flex;
+    gap: 30px;
+    margin-left: 20px;
+    margin-right: 20px;
+    margin-top: 200px;
+    height: 80%;
+}
+
+.card{
+    position: relative;
+    height: 290px;
+    width: 290px;
+    border-radius: 30px;
+    overflow: hidden;
+    cursor: pointer;
+}
+
+.card-blur{
+    position: absolute;
+    inset: 0;
+    background: rgba(189, 189, 189, 0.403);
+    backdrop-filter: blur(100px);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: opacity 0.4s ease;
+}
+
+.card-blur h2{
+    font-size: 26px;
+    font-weight: 400;
+}
+
+.card-content1,.card-content2,.card-content3,.card-content4,.card-content5{
+    position: absolute;
+    inset: 0;
+    background: white;
+    padding: 25px;
+    opacity: 0;
+    transition: all 0.45s ease;
+}
+
+.card-content1 p{
+    font-size: 14px;
+    line-height: 20px;
+}
+.card-content2 p{
+    font-size: 14px;
+    line-height: 20px;
+}
+.card-content3 p{
+    font-size: 14px;
+    line-height: 20px;
+}
+.card-content4 p{
+    font-size: 14px;
+    line-height: 20px;
+}
+.card-content5{
+    font-size: 14px;
+    line-height: 20px;
+}
+
+.card-content1 h6{
+    margin-top: 60px;
+    font-size: 13px;
+}
+.card-content2 h6{
+    margin-top: 70px;
+    font-size: 13px;
+}
+.card-content3 h6{
+    margin-top: 70px;
+    font-size: 13px;
+}
+.card-content4{
+    margin-top: 70px;
+    font-size: 13px;
+}
+.card-content5{
+    margin-top: 70px;
+    font-size: 13px;
+}
+.card:hover .card-blur{
+    opacity: 0;
+}
+.card:hover .card-content1,
+.card:hover .card-content2,
+.card:hover .card-content3,
+.card:hover .card-content4,
+.card:hover .card-content5{
+    opacity: 1;
+}

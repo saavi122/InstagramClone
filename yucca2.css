@@ -1,0 +1,246 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html,body{
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    height: 100%;
+    width: 100%;
+    background-repeat: no-repeat;
+    background-size: cover;
+    /* background-image: url("yucca.jpeg"); */
+}
+.nav{
+    top: 0;
+    left: 0;
+    position: fixed;
+    display: flex;
+    height: 80px;
+    width: 100%;
+    font-family: Magnetik (woff2) sans-serif sans-serif;
+    /* background-color: brown; */
+    z-index: 1;
+    border: #8D9384 solid 1px;
+}
+.nav-left{
+    display: flex;
+    height: 80px;
+    width: 300px;
+    /* background-color: blue; */
+    font-family: Magnetik (woff2) sans-serif sans-serif;
+}
+svg{
+    margin-left: 80px;
+    margin-top: 20PX;
+}
+.nav-left p{
+    margin-left: -75px;
+    margin-top: 20px;
+    font-size: 20px;
+    line-height: 20px;
+}
+.nav-left span{
+    font-weight: 800 !important;
+    font-family: magnetregular;
+}
+.nav-middle{
+    display: flex;
+    height: 80px;
+    width: 50%;
+    gap: 20px;
+    font-size: 14px;
+    padding-left: 50px;
+    padding-top: 35px;
+    white-space: nowrap;
+    cursor: pointer;
+    /* background-color: aqua; */
+    font-family: magnetregular;
+    color: #6B6A67;
+}
+.nav-right{
+    display: flex;
+}
+.nav-right .sym1{
+    margin-top: 30px;
+    margin-left: 50px;
+}
+.nav-right h4{
+    margin-top: 30px;
+    padding-left: 5px;
+    color: #8D9384;
+    font-size: 13px;
+}
+.sym{
+    margin-left: 10px;
+}
+.sym svg{
+    margin-left: 2px;
+    margin-top: 26px;
+    border: 1px solid black;
+    border-radius: 3px;
+}
+.hero{
+    height: 100vh;
+    width: 100%;
+    position: relative;
+}
+.hero img{
+    height: 100%;
+    width: 100%;
+    object-fit: cover;
+}
+.main{
+    margin-top: -570px;
+    margin-left: 160px;
+    font-size: 70px;
+}
+.con_2{
+    display: flex;
+    gap: 30px;
+    margin-left: 160px;
+    margin-top: 10px;
+}
+.card{
+    position: relative;
+    height: 300px;
+    width: 300px;
+    /* background-color: #8D9384; */
+    border-radius: 20px;
+}
+.card-blur{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: absolute;
+    inset: 0;
+    background: rgba(159, 159, 159, 0.378);
+    backdrop-filter: blur(100px);
+    transition: opacity 0.4s ease-in;
+    border-radius: 20px;
+}
+.card-blur h2{
+    font-size: 26px;
+}
+.card-content1, .card-content2, .card-content3{
+    position: absolute;
+    inset: 0;
+    background: white;
+    border-radius: 20px;
+    padding: 25px;
+    opacity: 0;
+    transition: all 0.45s ease;
+}
+.card:hover{
+    opacity: 0;
+}
+.card:hover , .card-content1:hover , .card-content2:hover, .card-content3:hover{
+    opacity: 1;
+}
+.card-content1 p{
+    font-size: 14px;
+    line-height: 20px;
+}
+.card-content2 p{
+    font-size: 14px;
+    line-height: 20px;
+}
+.card-content3 p{
+    font-size: 14px;
+    line-height: 20px;
+}
+.card-content1 h6{
+    padding-top: 50px;
+    font-size: 13px;
+}
+.card-content2 h6{
+    padding-top: 50px;
+    font-size: 13px;
+}
+.card-content3 h6{
+    padding-top: 50px;
+    font-size: 13px;
+}
+.card-content1:hover, .card-content2:hover, .card-content3:hover{
+    transform: translateY(-10px);
+}
+.marquee{
+    display: flex;
+    overflow: hidden;
+    position: relative;
+    height: 100%;
+    width: 100%;
+    justify-content: center;
+    background-color: #DFDAC6;
+}
+.marquee img{
+    object-fit: cover;
+    scale: 0.5;
+    margin-top: -550px;
+}
+.marquee-overlay{
+    display: flex;
+    height: 100%;
+    width: 100%;
+    position: absolute;
+    flex-direction: column;
+    justify-content: center;
+}
+.marquee-divs{
+    display: flex;
+    align-items: center;
+    height: 10vh;
+    width: 100%;
+}
+.marquee-track-top{
+    display: flex;
+    gap: 30px;
+    width: max-content;
+    animation: r1 20s infinite linear;
+}
+.marquee-track-bottom{
+    display: flex;
+    gap: 30px;
+    width: max-content;
+    animation: r2 20s infinite linear;
+}
+.marquee-container{
+    flex-shrink: 0;
+}
+.marquee-container1{
+    flex-shrink: 0;
+}
+@keyframes r1{
+    0%{
+        transform: translateX(0);
+    }100%{
+        transform: translateX(-50%);
+    }
+}
+@keyframes r2{
+    0%{
+        transform: translateX(-50%);
+    }100%{
+        transform: translateX(0%);
+    }
+}
+.box3{
+    height: 70%;
+    width: 100%;
+    background-color: #DFDAC6;
+}
+.box3 h3{
+    text-align: center;
+    padding-top: 150px;
+    font-size: 25px;
+}
+.btn1{
+    height: 25px;
+    width: 100px;
+    margin-left: 700px;
+    margin-top: 30px;
+    background-color: #1e1e1e;
+    border: none;
+    color: white;
+}

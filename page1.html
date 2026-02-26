@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        *{
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, Helvetica, sans-serif;
+        }
+        body{
+            background-color: #ebeaeadd;
+            overflow-x: hidden;
+
+        }
+        .box{
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            /* padding: 20px; */
+        }
+        nav{
+            display: flex;
+            align-items: center;
+            flex-direction: row;
+            justify-content: space-between;
+            width: 100%;
+            height: 100px;
+            padding: 10px;
+            gap: 10px;
+            background-color: #f5f5f5;
+
+        }
+        img{
+            width: 40px;
+            height: 40px;
+            margin-left: 20px;
+            border-radius: 50%;
+
+        }
+        .tags{
+            display: flex;
+            gap: 20px;
+            flex-direction: row;
+            margin-right: 70px;
+            padding-left: 60px ;
+            font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+            font-weight: bold;
+            font-size: 16px;
+            cursor: pointer;
+        }
+        p:nth-child(1){
+            color: #9f9f9f;
+        }
+        button{
+            padding: 10px 20px;
+            background-color: black;
+            color: white;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+            font-weight: bold;
+        }
+        .main{
+            position: relative;
+            display: flex;
+            justify-content: center;
+            font-size: 510px;
+            color:#bfff00;
+            font-family:'Times New Roman', Times, serif;
+            font-weight: bold;
+            opacity: 0.6;
+            z-index: 1;
+        }
+        .word{
+            position: relative;
+            z-index: 10;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            font-size: 80px;
+            margin-top: -300px;
+            margin-left:-2%;
+            font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+            font-weight: bold;
+            text-align: center;
+            line-height: 35px;
+            opacity: 0.9;
+            z-index: 5;
+
+        }
+
+        .word span{
+            display: block; 
+            font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;       
+        }
+        .circle{
+            position:absolute;
+            width:500px;
+            height:500px;
+            border-radius:50%;
+            margin-top: 80px;
+            margin-left: 32%;
+
+            background:
+            repeating-conic-gradient(
+                #C3F824 0deg 1deg,
+                transparent 1deg 4deg
+            );
+
+            opacity:0.5;
+            z-index:-1;
+        }
+        .hero{
+            position: relative;
+        }
+        .left-nav{
+            position: fixed;
+            left: 25px;
+            top: 80%;
+            transform: translateY(-50%);
+            z-index: 5;
+        }
+
+        .left-nav .social{
+            display: flex;
+            transform: rotate(-90deg);
+            transform-origin: left center;
+            gap: 20px;
+            /* letter-spacing: ; */
+        }
+
+        .left-nav span{
+            font-size: 14px;
+            font-weight: bold;
+            color: #000000;
+            white-space: nowrap;
+            cursor: pointer;
+            opacity: 0.9;
+        }
+
+        .left-nav span:hover{
+            color: black;
+        }
+    </style>
+</head>
+<body>
+    <div class="box">
+        <nav>
+            <img src="https://i.pinimg.com/736x/7e/a0/6f/7ea06fe60f018b2b8b4721ae0ff1b90a.jpg" alt="">
+            <div class="tags">
+            <p>Home</p>
+            <p>Agency</p>
+            <p>Expertise</p>
+            <p>Projects</p>
+            <p>People</p>
+            <p>Blog</p>
+            <p>Contact</p>
+            </div>
+
+            <button>Hire agency</button>
+        </nav>
+    </div>
+    <div class="left-nav">
+    <div class="social">
+        <span>Instagram</span>
+        <span>Twitter</span>
+        <span>Facebook</span>
+        <span>LinkedIn</span>
+    </div>
+</div>
+
+    <div class="hero">
+    <div class="circle"></div>
+    <div class="main">creative
+    </div>
+    <div class="word">We're a creative <span><br>digital agency</span></div>
+    </div>
+    
+</body>
+</html>

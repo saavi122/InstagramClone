@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Responsive Web Layout</title>
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+    }
+
+    body {
+      background-color: #f5f1e8;
+      color: #1f2933;
+    }
+
+    /* ================= NAVBAR ================= */
+    nav {
+      background-color: #6b4f3f;
+      color: #ffffff;
+      padding: 16px 40px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    /* ================= HERO ================= */
+    .hero {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 70px 40px;
+      gap: 60px;
+    }
+
+    .hero-text {
+      flex: 1;
+      min-width: 320px;
+    }
+
+    .hero-text h1 {
+      font-size: 2.8rem;
+      letter-spacing: 2px;
+      margin-bottom: 10px;
+    }
+
+    .tagline {
+      font-style: italic;
+      color: #6b4f3f;
+    }
+
+    .hero-image {
+      width: 600px;
+      height: 300px;
+      border-radius: 20px;
+      background-color: #e6d3b1;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 1.2rem;
+      color: #6b4f3f;
+      flex-shrink: 0;
+    }
+
+    /* ================= INFO TEXT ================= */
+    .info-text {
+      padding: 20px 40px 40px;
+      max-width: 900px;
+      font-size: 1.05rem;
+      line-height: 1.7;
+      color: #374151;
+    }
+
+    /* ================= BOX GRID ================= */
+    .box-section {
+      padding: 20px 40px 80px;
+      display: grid;
+      grid-template-columns: repeat(2, 300px);
+      gap: 100px;
+      justify-content: center;
+    }
+
+    /* Card wrapper */
+    .card {
+      width: 300px;
+      text-align: center;
+    }
+
+    /* Image box */
+    .box {
+      width: 300px;
+      height: 300px;
+      border: 2px solid #6b4f3f;
+      border-radius: 20px;
+      overflow: hidden;
+      background-color: #fffaf2;
+      box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+
+    .box:hover {
+      transform: scale(1.06);
+      box-shadow: 0 20px 40px rgba(0,0,0,0.18);
+    }
+
+    .box img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+      cursor: pointer;
+    }
+
+    /* Title below box */
+    .card-title {
+      margin-top: 14px;
+      font-size: 1.2rem;
+      letter-spacing: 2px;
+      color: #6b4f3f;
+    }
+
+    /* ================= RESPONSIVE ================= */
+    @media (max-width: 700px) {
+      .hero {
+        flex-direction: column;
+        gap: 30px;
+      }
+
+      .box-section {
+        grid-template-columns: 1fr;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- NAVBAR -->
+  <nav>
+    <h2>MyWebsite</h2>
+  </nav>
+
+  <!-- HERO SECTION -->
+  <section class="hero">
+    <div class="hero-text">
+      <h1>FROM DOCTORS FOR DOCTORS</h1>
+      <div class="tagline">
+        Because only doctors truly understand a doctor’s needs.
+      </div>
+    </div>
+
+    <div class="hero-image">
+      Image
+    </div>
+  </section>
+
+  <!-- INFO TEXT -->
+  <section class="info-text">
+    This platform is crafted with a deep understanding of the medical
+    ecosystem. From streamlined workflows to intuitive navigation, every
+    component is designed to support doctors in their daily professional
+    journey while maintaining elegance and simplicity across devices.
+  </section>
+
+  <!-- BOXES -->
+  <section class="box-section">
+
+    <div class="card">
+      <div class="box">
+        <a href="page1.html">
+          <img src="thesispic.1.jpg" alt="Thesis">
+        </a>
+      </div>
+      <h3 class="card-title">THESIS</h3>
+    </div>
+
+    <div class="card">
+      <div class="box">
+        <a href="page2.html">
+          <img src="researchpic.1.webp" alt="Research">
+        </a>
+      </div>
+      <h3 class="card-title">RESEARCH</h3>
+    </div>
+
+    <div class="card">
+      <div class="box">
+        <a href="page3.html">
+          <img src="img3.jpg" alt="Analysis">
+        </a>
+      </div>
+      <h3 class="card-title">ANALYSIS</h3>
+    </div>
+
+    <div class="card">
+      <div class="box">
+        <a href="page4.html">
+          <img src="img4.jpg" alt="Blogs">
+        </a>
+      </div>
+      <h3 class="card-title">OUR BLOGS</h3>
+    </div>
+
+  </section>
+
+</body>
+</html>
+

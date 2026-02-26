@@ -1,0 +1,178 @@
+*{
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        html,body{
+            font-family: Georgia, 'Times New Roman', Times, serif;
+            background-color: #D7CFC4;
+            height: 100%;
+            width: 100%;
+            background-image: url("yucca.jpeg");
+            background-repeat: no-repeat;
+            background-size: cover;
+        }
+        .nav{
+            display: flex;
+            border: 1px solid rgb(148, 148, 148);
+        }
+        .nav-left{
+            height: 100px;
+            width: 55%;
+            padding-left: 160px;
+            padding-top: 20px;
+            font-size: 12px;
+        }
+        .nav-left .img{
+            width: 80px;
+            height: 80px;
+        }
+        .nav-left img{
+            width: 80px;
+            height: 80px;
+            margin-left: -40px;
+            margin-top: -10px;
+            border-radius: 10px;
+        }
+        .nav-left h1{
+            margin-top: -75px;
+            margin-left: 60px;
+            font-family: Magnetik (woff2) sans-serif sans-serif;
+            line-height: 20px;
+        }
+        .nav-middle{
+            display: flex;
+            height: 100px;
+            width: 60%;
+            gap: 30px;
+            font-size: 14px;
+            padding-top: 35px;
+            white-space: nowrap;
+            cursor: pointer;
+        }
+        .nav {
+            display: flex;
+            align-items: center;
+            padding: 0 10px;
+        }
+        .nav:hover{
+            background-color: white;
+            transition: all ease-in 0.6ms;
+        }
+        .nav-right{
+            display: flex;
+            height: 100px;
+            width: 100%;
+        }
+        .nav-right h3{
+            margin-top: 34px;
+            margin-left: 150px;
+            /* background-color: rgba(255, 255, 255, 0.701) ; */
+            height: 25px;
+        }
+        .nav-right .i1{
+            height: 25px;
+            width: 25px;
+            /* background-color: rgba(255, 255, 255, 0.701); */
+            margin-top: 35px;
+            margin-left: 20px;
+            border: black solid 2px;
+        }
+        .nav-right .i2{
+            height: 25px;
+            width: 25px;
+            /* background-color:rgba(255, 255, 255, 0.701) ; */
+            margin-top: 35px;
+            margin-left: 20px;
+            border: black solid 2px;
+        }
+        .i1 i{
+            padding-left: 1px;
+            padding-top: 5px;
+        }
+        .i2 i{
+            padding-left: 4px;
+            padding-top: 5px;
+        }
+
+        .main{
+            font-size: 70px;
+            margin-left: 150px;
+            margin-top: 60px;
+        }
+
+        .con_2{
+            display: flex;
+            gap: 30px;
+            margin-left: 150px;
+            margin-top: 40px;
+        }
+
+        .card{
+            position: relative;
+            height: 290px;
+            width: 290px;
+            border-radius: 30px;
+            overflow: hidden;
+            cursor: pointer;
+        }
+
+        .card-blur{
+            position: absolute;
+            inset: 0;
+            background: rgba(189, 189, 189, 0.403);
+            backdrop-filter: blur(100px);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            transition: opacity 0.4s ease;
+        }
+
+        .card-blur h2{
+            font-size: 26px;
+            font-weight: 400;
+        }
+
+        .card-content1,.card-content2,.card-content3{
+            position: absolute;
+            inset: 0;
+            background: white;
+            padding: 25px;
+            opacity: 0;
+            transition: all 0.45s ease;
+        }
+
+        .card-content1 p{
+            font-size: 14px;
+            line-height: 20px;
+        }
+        .card-content2 p{
+            font-size: 14px;
+            line-height: 20px;
+        }
+        .card-content3 p{
+            font-size: 14px;
+            line-height: 20px;
+        }
+
+        .card-content1 h6{
+            margin-top: 60px;
+            font-size: 13px;
+        }
+        .card-content2 h6{
+            margin-top: 70px;
+            font-size: 13px;
+        }
+        .card-content3 h6{
+            margin-top: 70px;
+            font-size: 13px;
+        }
+        .card:hover .card-blur{
+            opacity: 0;
+        }
+        .card:hover .card-content1,
+        .card:hover .card-content2,
+        .card:hover .card-content3{
+            opacity: 1;
+        }
